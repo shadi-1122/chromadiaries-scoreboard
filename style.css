@@ -1,0 +1,30 @@
+body {
+  background-image: url("./spin-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.Candidate {
+  text-align: center;
+  font-size: 42pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+.letter {
+  text-align: center;
+  font-size: 42pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+.letterh {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+tr:nth-child(even) {
+  background: rgb(226, 244, 255);
+}
+tr:nth-child(od) {
+  background: rgb(255, 255, 255);
+}
